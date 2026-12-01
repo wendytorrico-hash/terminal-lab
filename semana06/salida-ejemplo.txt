@@ -1,0 +1,24 @@
+=== Sistema ===
+Linux linux-laura 7.0.0-44-generic #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+up 4 hours, 23 minutes
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       2.8Gi       210Mi        65Mi       523Mi       554Mi
+=== Usuario ===
+laura
+uid=1000(laura) gid=1000(laura) groups=1000(laura),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd)
+laura adm cdrom sudo dip plugdev users lpadmin lxd
+=== Disco ===
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           680M  3.3M  677M   1% /run
+/dev/sda2        40G  7.3G   30G  20% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+tmpfs           1.7G  7.4M  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           340M  112K  340M   1% /run/user/1000
+12K	.
