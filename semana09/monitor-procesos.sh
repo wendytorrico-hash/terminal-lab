@@ -34,3 +34,19 @@ echo "Proceso de prueba lanzado con PID=$PID"
 ps -p "$PID" -o pid,stat,cmd
 jobs -l
 echo ""
+
+echo "=== Terminacion en dos etapas ==="
+# Primero se pide terminar mediante SIGTERM
+kill -TERM "$PID" || true
+sleep 1
+
+# Si sigue vivo, se utiliza SIGKILL
+if kill -0 "$PID" 2>/dev/null; then
+    kill -KILL "$PID"
+    echo "No respondio a SIGTERM: se envio SIGKILL"
+else
+    echo "Termino correctamente con SIGTERM"
+fi
+
+echo ""
+echo "Monitoreo completado."
