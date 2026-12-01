@@ -1,7 +1,7 @@
 #!/bin/bash
 # organizar-archivos.sh - Clasifica archivos por extension y aplica permisos
-# Autor: Nombre Apellido
-# Fecha: 2026-02-15
+# Autor: Wendy Torrico
+# Fecha: 2026-11-26
 # Uso: ./organizar-archivos.sh
 # Descripcion: genera 50 archivos en trabajo/ y los clasifica en organized/
 #              por extension, aplicando permisos distintos a cada categoria.

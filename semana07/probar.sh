@@ -1,6 +1,6 @@
 #!/bin/bash
 # probar.sh - Ejecuta los casos de casos-prueba.md y compara los codigos
-# Autor: Nombre Apellido
+# Autor: Wendy Torrico
 # Uso: ./probar.sh
 # Nota: sin -e, porque aqui un codigo distinto de 0 es lo esperado
 set -uo pipefail

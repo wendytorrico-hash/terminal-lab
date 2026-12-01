@@ -1,7 +1,7 @@
 #!/bin/bash
 # validador.sh - Valida una ruta y devuelve un codigo distinto por cada fallo
-# Autor: Nombre Apellido
-# Fecha: 2026-02-15
+# Autor: Wendy Torrico
+# Fecha: 2026-11-26
 # Uso: ./validador.sh <ruta>
 # Codigos: 0 exito, 1 no existe, 2 uso incorrecto, 3 sin lectura,
 #          4 tipo desconocido

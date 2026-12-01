@@ -1,7 +1,7 @@
 #!/bin/bash
 # respaldar-trabajo.sh
-# Autor: Nombre Apellido
-# Fecha: 2026-02-15
+# Autor: Wendy Torrico
+# Fecha: 2026-11-26
 # Respalda los archivos modificados en los ultimos N dias (por omision, 7 dias)
 # Uso: ./respaldar-trabajo.sh [dias]
 # Descripcion: empaqueta en respaldos/ los archivos recientes de esta carpeta,

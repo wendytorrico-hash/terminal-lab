@@ -1,7 +1,7 @@
 #!/bin/bash
 # info-sistema.sh — Reporte del sistema con opciones -u, -d y -h
-# Autor: Nombre Apellido
-# Fecha: 2026-02-15
+# Autor: Wendy Torrico
+# Fecha: 2026-11-26
 # Uso: ./info-sistema.sh [-u] [-d] [-h]
 # Codigos de salida: 0 exito, 2 uso incorrecto
 
