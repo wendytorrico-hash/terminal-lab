@@ -1,21 +1,21 @@
 === Monitor de procesos ===
 Usuario: laura
-Fecha: Tue Dec  1 04:44:05 AM UTC 2026
+Fecha: Tue Dec  1 04:52:04 AM UTC 2026
 
 === Procesos del usuario ordenados por %CPU ===
     PID STAT %CPU %MEM COMMAND
-  33857 R+    100  0.1 ps
-  15698 Sl   10.3 23.6 Isolated Web Co
-  33725 Sl    9.1  6.8 ptyxis
-   9684 Sl    9.1 15.8 firefox
-   3607 Ssl   7.4 10.2 gnome-shell
-  10427 Sl    0.6  1.8 Isolated Servic
-  33485 Sl    0.5  1.1 gjs
-   9847 Sl    0.2  3.2 Privileged Cont
-  33768 Ss    0.2  0.1 bash
+  34256 R+   33.3  0.1 ps
+  34140 Rl   23.0  6.8 ptyxis
+  15698 Sl   10.3 24.3 Isolated Web Co
+   9684 Sl    9.1 15.0 firefox
+   3607 Rsl   7.4 10.0 gnome-shell
+  34039 Sl    1.4  1.8 gjs
+  10427 Sl    0.6  1.9 Isolated Servic
+  34183 Ss    0.6  0.1 bash
+  34151 Ssl   0.2  0.2 ptyxis-agent
+   9847 Sl    0.2  3.4 Privileged Cont
   10040 Sl    0.1  4.7 Isolated Web Co
    3067 Ssl   0.1  0.1 pipewire
-  33735 Ssl   0.1  0.2 ptyxis-agent
   10414 Sl    0.1  1.0 Isolated Web Co
   10407 Sl    0.0  0.5 Utility Process
    3692 Ssl   0.0  0.1 ibus-daemon
@@ -25,17 +25,17 @@ Fecha: Tue Dec  1 04:44:05 AM UTC 2026
    3074 Ssl   0.0  0.2 wireplumber
 
 === Proceso de mayor consumo ===
-  33859 ps               100
+  34258 ps               200
 
 === Conteo por estado ===
-      3 R
-     96 S
+      1 R
+     98 S
 
 === Proceso de prueba ===
-Proceso de prueba lanzado con PID=33871
+Proceso de prueba lanzado con PID=34270
     PID STAT CMD
-  33871 S+   sleep 60
-[1]+ 33871 Running                    sleep 60 &
+  34270 S+   sleep 60
+[1]+ 34270 Running                    sleep 60 &
 
 === Terminacion en dos etapas ===
 Termino correctamente con SIGTERM
