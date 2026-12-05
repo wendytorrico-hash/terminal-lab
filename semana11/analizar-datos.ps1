@@ -17,3 +17,28 @@ param (
 
 Write-Output " === Analisis de $Log === "
 Write-Output " "
+
+if (-not (Test-Path -LiteralPath $Log -PathType Leaf)) {
+    throw "No se encontro el archivo: $Log"
+}
+
+$registros = @(
+    Get-Content -LiteralPath $Log | ForEach-Object {
+        if ($_ -match '^(\S+).*\[(\d{2}/\w{3}/\d{4}):(\d{2}):.*\]\s+"\S+\s+(\S+)\s+HTTP/[\d.]+"\s+(\d{3})\s+(\d+)$') {
+            [PSCustomObject]@{
+                IP       = $Matches[1]
+                Hora     = $Matches[3]
+                Recurso  = $Matches[4]
+                Estado   = [int]$Matches[5]
+                Bytes    = [int]$Matches[6]
+            }
+        }
+    }
+)
+
+if ($registros.Count -eq 0) {
+    throw "No se encontraron registros validos."
+}
+
+Write-Output "Registros leidos: $($registros.Count)"
+Write-Output " "
