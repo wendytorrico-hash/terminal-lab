@@ -59,3 +59,20 @@ Get-ResumenPorCategoria | Sort-Object Categoria |
 
 Write-Output "=== 4. Categoria A con Valor mayor que 50 ==="
 Get-DosCondiciones | Format-Table -AutoSize | Out-String | Write-Output
+
+function Get-CategoriasUnicas {
+    $datos | Select-Object -ExpandProperty Categoria -Unique | Sort-Object
+}
+
+function Get-Totales {
+    $datos | Measure-Object Valor -Sum -Average -Maximum -Minimum |
+        Select-Object Count, Sum, Average, Maximum, Minimum
+}
+
+Write-Output "=== 5. Categorias distintas, ordenadas ==="
+Get-CategoriasUnicas | Out-String | Write-Output
+
+Write-Output "=== 6. Totales del conjunto ==="
+Get-Totales | Format-Table -AutoSize | Out-String | Write-Output
+
+Write-Output "Consultas completadas."
