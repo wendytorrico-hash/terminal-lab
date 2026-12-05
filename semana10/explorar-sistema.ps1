@@ -15,6 +15,10 @@ Uso: pwsh ./explorar-sistema.ps1
 Write-Output "Exploracion del sistema - PowerShell"
 Write-Output ""
 
+# ==========================================
+# FUNCIONES
+# ==========================================
+
 function Get-DirInfo {
     param (
         [string] $Path,
@@ -43,14 +47,25 @@ function Show-Seccion {
     Write-Output ""
 }
 
+# ==========================================
+# EXPLORACION DE LOS SEIS DIRECTORIOS
+# ==========================================
+
 Show-Seccion -Path "/etc" -Desc "/etc guarda la configuracion del sistema en texto plano."
+
 Show-Seccion -Path "/var" -Desc "/var guarda datos que cambian: registros, colas y caches."
+
 Show-Seccion -Path "/home" -Desc "/home contiene un subdirectorio por usuario."
 
 Show-Seccion -Path "/bin" -Desc "/bin contiene los programas esenciales del sistema."
+
 Show-Seccion -Path "/tmp" -Desc "/tmp contiene archivos temporales que se borran al reiniciar."
+
 Show-Seccion -Path "/proc" -Desc "/proc es virtual: el kernel genera su contenido al leerlo."
 
+# ==========================================
+# DESCUBRIMIENTO
+# ==========================================
 
 Write-Output "=== Descubrimiento ==="
 
